@@ -31,6 +31,4 @@ public class ResumeController {
         return new ResponseEntity<>(stringObjectMap, HttpStatus.OK);
 
     }
-
-
 }
